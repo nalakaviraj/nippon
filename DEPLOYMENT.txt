@@ -1,0 +1,35 @@
+GitHub to Hostinger deployment
+
+Repository: https://github.com/nalakaviraj/nippon
+Production: https://nippon.teragon.host
+Trigger: push to main, or Actions > Deploy SpareCom to Hostinger > Run workflow.
+
+One-time repository setting:
+Settings > Secrets and variables > Actions > New repository secret
+Name: HOSTINGER_SSH_KEY
+Value: complete contents of .local/github-deploy-key, including BEGIN/END lines.
+The matching public key is installed on Hostinger with forwarding and PTY disabled.
+Never commit the private key. .local/ is ignored by Git.
+
+Deployment behavior:
+- Validate PHP and shell syntax and build a clean production layout.
+- Upload to a private staging directory, then lock deployments on the server.
+- Back up code and public files; keep the five most recent backups.
+- Briefly put the application in maintenance mode, update code and rebuild views.
+- Check the HTTPS homepage and admin login page; restore prior code on failure.
+- Keep .env, database contents, sessions, uploads, timezone, Firebase config and
+  admin custom CSS. Existing media files are never overwritten by a code push.
+- No database imports, migrations, or dependency downloads run automatically.
+  Bundled vendor dependencies are versioned because they contain security fixes.
+
+Source layout:
+Files/core -> sparecom-release/core (private)
+Files/assets -> public_html/assets
+Files/index.php and .htaccess -> transformed for production at build time.
+Do not upload Files/install or local-router.php to the hosting document root.
+
+Backups: ~/domains/nippon.teragon.host/sparecom-backup/deploy-*.tar.gz
+Release marker: ~/domains/nippon.teragon.host/sparecom-release/current-release
+Review workflow logs under the repository Actions tab if a deployment fails.
+Changes to an existing image filename must be made through admin or deployed
+manually; use new filenames for media added through Git.

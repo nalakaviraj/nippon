@@ -1,0 +1,388 @@
+{
+    "banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Banner Section",
+        "element": {
+            "images": {
+                "image": {
+                    "size": "1920x700"
+                }
+            },
+            "tag": "text",
+            "heading": "text",
+            "highlight_position": "text",
+            "short_description": "text",
+            "button_text": "text",
+            "click_url": "text",
+            "modal": false
+        }
+    },
+    "search": {
+        "builder": false,
+        "name": "Search Section"
+    },
+    "client": {
+        "builder": true,
+        "name": "Client Section",
+        "element": {
+            "images": {
+                "image": {
+                    "size": "140x30"
+                }
+            },
+            "modal": true
+        }
+    },
+    "popular_categories": {
+        "builder": true,
+        "name": "Popular Category Section",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "button": "text",
+            "button_url": "text"
+        }
+    },
+    "feature": {
+        "builder": false,
+        "name": "Feature Section"
+    },
+    "top_selling_product": {
+        "builder": true,
+        "name": "Top Selling Section",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "button": "text",
+            "button_url": "text"
+        }
+    },
+    "top_deals": {
+        "builder": true,
+        "name": "Top Deals Section",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "button": "text",
+            "button_url": "text"
+        }
+    },
+    "brand": {
+        "builder": true,
+        "name": "Brand Section",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "page_tag": "text",
+            "page_title": "text",
+            "button": "text",
+            "button_url": "text"
+        }
+    },
+    "latest_product": {
+        "builder": true,
+        "name": "Latest Product",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "button": "text",
+            "button_url": "text"
+        }
+    },
+    "testimonial": {
+        "builder": true,
+        "name": "Testimonial Product",
+        "content": {
+            "title": "text",
+            "subtitle": "text",
+            "review_text": "text",
+            "rating_number": "text",
+            "select": {
+                "name": "rating",
+                "options": {
+                    "1": "One Star",
+                    "2": "Two Star",
+                    "3": "Three Star",
+                    "4": "Four Star",
+                    "5": "Five Star"
+                }
+            }
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "60x60"
+                }
+            },
+            "name": "text",
+            "designation": "text",
+            "review": "textarea",
+            "select": {
+                "name": "rating",
+                "options": {
+                    "1": "One Star",
+                    "2": "Two Star",
+                    "3": "Three Star",
+                    "4": "Four Star",
+                    "5": "Five Star"
+                }
+            },
+            "modal": true
+        }
+    },
+    "cta": {
+        "builder": true,
+        "name": "Cta Section",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1290x360"
+                }
+            },
+            "tag": "text",
+            "title": "text",
+            "description": "textarea",
+            "first_button_text": "text",
+            "first_button_url": "text",
+            "second_button_text": "text",
+            "second_button_url": "text"
+        }
+    },
+    "limited_stock": {
+        "builder": true,
+        "name": "Limited Stock Section",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "button": "text",
+            "button_url": "text"
+        }
+    },
+    "video_feature": {
+        "builder": true,
+        "name": "Video Feature",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1295x330"
+                }
+            },
+            "video_link": "text"
+        }
+    },
+    "special_offer": {
+        "builder": true,
+        "name": "Special Offer",
+        "content": {
+            "title": "text",
+            "subtitle": "text",
+            "button_name": "text"
+        }
+    },
+    "blog": {
+        "builder": true,
+        "name": "Blog Section",
+        "content": {
+            "tag": "text",
+            "title": "text",
+            "button": "text",
+            "button_url": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "1240x550",
+                    "thumb": "620x275"
+                }
+            },
+            "title": "text",
+            "slug": "title",
+            "description": "textarea-nic",
+            "modal": false,
+            "seo": true
+        }
+    },
+    "social_icon": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Social Icons",
+        "element": {
+            "title": "text",
+            "social_icon": "icon",
+            "url": "text",
+            "modal": true
+        }
+    },
+    "highlight": {
+        "builder": true,
+        "name": "Highlight Section",
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "modal": false
+        }
+    },
+    "login": {
+        "builder": true,
+        "name": "Login Page",
+        "content": {
+            "images": {
+                "background_image": {
+                    "size": "890x750"
+                },
+                "user_image": {
+                    "size": "170x40"
+                }
+            },
+            "title": "text",
+            "subtitle": "text",
+            "short_description": "text",
+            "trusted_text": "text",
+            "form_title": "text"
+        }
+    },
+    "register": {
+        "builder": true,
+        "name": "Registration Page",
+        "content": {
+            "images": {
+                "background_image": {
+                    "size": "890x750"
+                },
+                "user_image": {
+                    "size": "170x40"
+                }
+            },
+            "title": "text",
+            "subtitle": "text",
+            "short_description": "text",
+            "trusted_text": "text",
+            "form_title": "text"
+        }
+    },
+    "footer": {
+        "builder": true,
+        "name": "Footer Section",
+        "content": {
+            "subscriber_title": "text",
+            "subscriber_desc": "text",
+            "short_description": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "60x40"
+                }
+            },
+            "modal": true
+        }
+    },
+    "about": {
+        "builder": true,
+        "name": "About Us Section",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "700x530"
+                },
+                "avatar_image": {
+                    "size": "255x85"
+                }
+            },
+            "title": "text",
+            "subtitle": "text",
+            "review_text": "text",
+            "review_number": "text",
+            "select": {
+                "name": "rating",
+                "options": {
+                    "1": "One Star",
+                    "2": "Two Star",
+                    "3": "Three Star",
+                    "4": "Four Star",
+                    "5": "Five Star"
+                }
+            },
+            "brand_text": "text",
+            "video_url": "text",
+            "description": "textarea-nic"
+        },
+        "element": {
+            "images": {
+                "brand_image": {
+                    "size": "135x50"
+                }
+            },
+            "modal": true
+        }
+    },
+    "contact": {
+        "builder": true,
+        "name": "Contact Us",
+        "content": {
+            "images": {
+                "thumb_image": {
+                    "size": "635x390"
+                },
+                "mail_image": {
+                    "size": "35x35"
+                },
+                "phone_image": {
+                    "size": "35x35"
+                },
+                "address_image": {
+                    "size": "35x35"
+                }
+
+            },
+            "email_title": "text",
+            "email_desc": "text",
+            "email_address": "text",
+            "number_title": "text",
+            "number_desc": "text",
+            "number": "text",
+            "address_title": "text",
+            "address_desc": "text",
+            "address": "text",
+            "title": "text",
+            "heading": "text",
+            "subheading": "text",
+            "google_map_link": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "35x35"
+                }
+            },
+            "title": "text",
+            "modal": true
+        }
+    },
+    "page_banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Page Banner",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1920x575"
+                }
+            }
+        }
+    },
+    "policy_pages": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Policy Pages",
+        "hide_builder": true,
+        "element": {
+            "title": "text",
+            "slug": "title",
+            "details": "textarea-nic",
+            "modal": false,
+            "seo": true
+        }
+    }
+}

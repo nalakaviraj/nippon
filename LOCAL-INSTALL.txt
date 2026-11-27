@@ -1,0 +1,28 @@
+SpareCom local installation
+
+Site: http://127.0.0.1:8091
+Admin: http://127.0.0.1:8091/admin
+Admin credentials: .local/admin-login.txt (private file)
+
+Start: ./start-local.sh
+Stop web server: Ctrl+C in its terminal.
+Stop database: docker stop sparecom-db
+Database data persists in the sparecom-db-data Docker volume.
+
+Use the supplied start script: its router blocks internal files and installers,
+and it loads the local GD and BCMath PHP extensions.
+The server listens only on 127.0.0.1.
+
+Security changes:
+- Replaced the credential-leaking browser installer with a 404 response.
+- Removed automatic remote code/SQL installation and activation file writes.
+- Blocked vendor licensing/template/report calls through the shared HTTP helper.
+- Enabled TLS verification in the shared HTTP helper.
+- Removed the public cache-clearing route; disabled debug output.
+- Blocked HTTP access to core, install, dotfiles and executable asset uploads.
+- Replaced demo admin credentials and disabled bundled demo extensions.
+
+Original changed files are in .security-backups, outside the web root.
+This cleanup does not certify all bundled third-party dependencies or restore
+this modified distribution's provenance. External mail/payment services need
+separate configuration before use.

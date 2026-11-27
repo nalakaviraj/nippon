@@ -1,0 +1,1 @@
+<li><span class="cart-subtotal-text">@lang('Subtotal'):</span> <span class="itemSubtotal cart-value">{{ showAmount($item['subtotal']) }}</span></li>

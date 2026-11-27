@@ -1,0 +1,1 @@
+<h6 class="cart-list-item__title"><a href="{{ route('product.details', $item['product_slug']) }}">{{ __($item['product_name']) }}</a></h6>

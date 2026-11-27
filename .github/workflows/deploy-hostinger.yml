@@ -34,8 +34,9 @@ jobs:
           HOSTINGER_SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
           DEPLOY_KEY_FILE: ${{ runner.temp }}/hostinger-deploy-key
         run: |
-          test -n "$HOSTINGER_SSH_KEY" || { echo 'Missing HOSTINGER_SSH_KEY repository secret'; exit 1; }
+          test -n "$HOSTINGER_SSH_KEY" || { echo '::error::Missing HOSTINGER_SSH_KEY repository secret. Add it under Settings > Secrets and variables > Actions > Repository secrets.'; exit 1; }
           umask 077
           printf '%s\n' "$HOSTINGER_SSH_KEY" > "$DEPLOY_KEY_FILE"
           trap 'rm -f -- "$DEPLOY_KEY_FILE"' EXIT
+          ssh-keygen -y -f "$DEPLOY_KEY_FILE" > /dev/null 2>&1 || { echo '::error::HOSTINGER_SSH_KEY is not a readable, unencrypted private SSH key. Copy the complete .local/github-deploy-key file, including its BEGIN and END lines.'; exit 1; }
           bash scripts/deploy-hostinger.sh "$RUNNER_TEMP/sparecom-build" "${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
